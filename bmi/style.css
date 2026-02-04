@@ -1,0 +1,28 @@
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 100vh;
+  flex-direction: column;
+  font-size: 50px;
+  gap: 15px;
+}
+
+.weight,
+.height {
+  width: 50%;
+  padding: 25px;
+  font-size: 25px;
+}
+
+.btn {
+  padding: 15px;
+  border-radius: 45px;
+}
